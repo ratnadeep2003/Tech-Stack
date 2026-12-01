@@ -36,13 +36,13 @@ Number line analogy, with reference to **70**:
 
 Let `f(n)` and `g(n)` be non-negative functions of `n`, and `n₀ > 0`.
 
-| Notation | Definition (for all n ≥ n₀) | Quantifier on c | lim f(n)/g(n)* | Like |
-|---|---|---|---|---|
-| f = O(g) | f(n) ≤ c·g(n) | some c > 0 | < ∞ | ≤ |
-| f = Ω(g) | f(n) ≥ c·g(n) | some c > 0 | > 0 | ≥ |
-| f = Θ(g) | c₁·g(n) ≤ f(n) ≤ c₂·g(n) | some c₁, c₂ > 0 | finite, non-zero | = |
-| f = o(g) | f(n) < c·g(n) | **every** c > 0 | 0 | < |
-| f = ω(g) | f(n) > c·g(n) | **every** c > 0 | ∞ | > |
+| Notation | Definition (for all n ≥ n₀) | Quantifier on c | lim f(n)/g(n)* |
+|---|---|---|---|
+| f = O(g) | f(n) ≤ c·g(n) | some c > 0 | < ∞ |
+| f = Ω(g) | f(n) ≥ c·g(n) | some c > 0 | > 0 |
+| f = Θ(g) | c₁·g(n) ≤ f(n) ≤ c₂·g(n) | some c₁, c₂ > 0 | finite, non-zero |
+| f = o(g) | f(n) < c·g(n) | **every** c > 0 | 0 |
+| f = ω(g) | f(n) > c·g(n) | **every** c > 0 | ∞ |
 
 \* The limit test applies when the limit exists. For o and ω, `n₀` may depend on `c`.
 
